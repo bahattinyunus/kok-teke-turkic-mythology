@@ -2,9 +2,6 @@
 
 # Kök-Teke: Türk Mitolojisinde Dağ Tekesi ve Dikey Bilincin Ontolojisi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 Türk kozmolojisinin en derin ve gizemli figürlerinden biri olan **Dağ Tekesi (Kök-Teke)**, yalnızca bir hayvan figürü değil; yer, gök ve insan arasındaki ontolojik bağın sarp kayalıklardaki imza mühürdür. Bu depo (repo), bozkırın dikey felsefesini, petrogliflerin sessiz çığlığını ve Kağanların mühürlerindeki gizli iradeyi bilimsel ve felsefi bir süzgeçten geçirerek bir araya getirmeyi amaçlayan kapsamlı bir dijital kütüphanedir.
 
 ---
